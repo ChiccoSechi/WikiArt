@@ -1,0 +1,12 @@
+.env
+# Dataset
+wikiart_dataset/
+# Models
+custom_models/
+finetuned_models/
+# Retrivial
+retrieval_db/
+# Virtual env
+venv/
+# Double Check on .pth files
+*.pth

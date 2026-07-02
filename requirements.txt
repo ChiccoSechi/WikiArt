@@ -1,0 +1,12 @@
+datasets
+numpy
+python-dotenv
+ipykernel
+matplotlib
+seaborn
+scikit-learn
+torch
+torchvision
+timm
+tqdm
+gradio
