@@ -174,6 +174,8 @@ python main.py plot-embeddings --models cnn_attention convnext_tiny_full
 
 ## Gradio UI
 
+![Demo](docs/wikiart.gif)
+
 ```bash
 python gradio_UI.py
 ```
